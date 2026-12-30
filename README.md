@@ -1,6 +1,6 @@
 ﻿# Game Showcase
 
-This repository serves as a public record of my game projects, including unfinished ones. Each project has a page with a download or a link to play in your browser.
+Just an informal record of my game development activities, and a small sign that some unreleased games exist. Each project has a page with a download or a link to play in your browser.
 
 Games marked **In development** may be incomplete or unplayable. Unless otherwise noted, the games are in Japanese.
 
